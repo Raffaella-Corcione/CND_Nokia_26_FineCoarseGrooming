@@ -41,6 +41,8 @@ python -m grooming --topology my_links.csv              # another network (see b
 python -m pytest                                        # tests
 ```
 
+What each test checks is explained in [`tests/README.md`](tests/README.md).
+
 | option | meaning |
 |---|---|
 | `--topology` | `.csv` with the links (`node_a,node_b,length_km`) or a PyNet2Plan `.json` (default: Spain-7) |
@@ -99,7 +101,7 @@ grooming/        the simulator (python -m grooming)
   topology.py    CSV/JSON loading             stats.py, report.py, plots.py, cli.py
 data/topologies/ Spain-7 as CSV (exported from the PyNet2Plan data of the CND lab)
 results/spain7/  results of the run above
-tests/           invariants (limits, spectrum, ODU counts) on Spain-7, a ring and a mesh, plus targeted cases
+tests/           invariants and targeted cases, explained in tests/README.md
 documentation/   project documents
 ```
 
