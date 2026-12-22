@@ -1,0 +1,6 @@
+numpy
+networkx>=3.0
+matplotlib>=3.5
+pytest>=7
+# PyNet2Plan (Politecnico di Milano, CND lab): serve solo il modulo `pynet2plan.network` per il grafo di rete
+pynet2plan @ git+https://github.com/bonsai-lab-polimi/pynet2plan-lab.git
