@@ -1,0 +1,101 @@
+node,lat,lon
+"Seattle, Washington",47.6038321,-122.330062
+"Portland, Oregon",45.5202471,-122.674194
+"Eugene, Oregon",44.0505054,-123.0950506
+"Sacramento, California",38.5810606,-121.493895
+"San Francisco, California",37.7792588,-122.4193286
+"San Jose, California",37.3361663,-121.890591
+"Modesto, California",37.6393419,-120.9968892
+"Bakersfield, California",35.3738712,-119.019463
+"Los Angeles, California",34.0536909,-118.242766
+"San Diego, California",32.7174202,-117.162772
+"Las Vegas, Nevada",36.1672559,-115.148516
+"Salt Lake City, Utah",40.7596198,-111.886797
+"Boise, Idaho",43.6166163,-116.200886
+"Spokane, Washington",47.6571934,-117.42351
+"Tempe, Arizona",33.4255117,-111.940016
+"Tucson, Arizona",32.2228765,-110.974847
+"El Paso, Texas",31.7601164,-106.4870404
+"Albuquerque, New Mexico",35.0841034,-106.650985
+"Denver, Colorado",39.7392364,-104.984862
+"Fort Collins, Colorado",40.5871782,-105.0770113
+"Billings, Montana",45.7874957,-108.49607
+"Fargo, North Dakota",46.877229,-96.789821
+"Sioux Falls, South Dakota",43.5476008,-96.7293629
+"Omaha, Nebraska",41.2587459,-95.9383758
+"Kansas City, Missouri",39.100105,-94.5781416
+"Wichita, Kansas",37.6922361,-97.3375448
+"Oklahoma City, Oklahoma",35.4729886,-97.5170536
+"Dallas, Texas",32.7762719,-96.7968559
+"San Antonio, Texas",29.4246002,-98.4951405
+"Lubbock, Texas",33.5855677,-101.8470215
+"Amarillo, Texas",35.20729,-101.8371192
+"Houston, Texas",29.7589382,-95.3676974
+"Waco, Texas",31.5491899,-97.1474628
+"Shreveport, Louisiana",32.5135356,-93.7477839
+"Jackson, Mississippi",32.2998686,-90.1830408
+"New Orleans, Louisiana",29.9759983,-90.0782127
+"Little Rock, Arkansas",34.7465071,-92.2896267
+"Memphis, Tennessee",35.1460249,-90.0517638
+"St Louis, Missouri",38.6280278,-90.1910154
+"Des Moines, Iowa",41.5868654,-93.6249494
+"Minneapolis, Minnesota",44.9772995,-93.2654692
+"Milwaukee, Wisconsin",43.0386475,-87.9090751
+"Chicago, Illinois",41.8755616,-87.6244212
+"Peoria, Illinois",40.6938609,-89.5891008
+"South Bend, Indiana",41.6833813,-86.2500066
+"Grand Rapids, Michigan",42.9632425,-85.6678639
+"Detroit, Michigan",42.3315509,-83.0466403
+"Toledo, Ohio",41.6529143,-83.5378173
+"Columbus, Ohio",39.9622601,-83.0007065
+"Indianapolis, Indiana",39.7683331,-86.1583502
+"Cincinnati, Ohio",39.1014537,-84.5124602
+"Louisville, Kentucky",38.2542376,-85.759407
+"Cleveland, Ohio",41.4996574,-81.6936772
+"Pittsburgh, Pennsylvania",40.4416941,-79.9900861
+"Charleston, West Virginia",38.3505995,-81.6332812
+"Nashville, Tennessee",36.1622767,-86.7742984
+"Knoxville, Tennessee",35.9603948,-83.9210261
+"Beckley, West Virginia",37.7781702,-81.1881557
+"Charlotte, North Carolina",35.2272086,-80.8430827
+"Atlanta, Georgia",33.7489924,-84.3902644
+"Birmingham, Alabama",33.5206824,-86.8024326
+"Montgomery, Alabama",32.3669656,-86.3006485
+"Mobile, Alabama",30.6913462,-88.0437509
+"Tallahassee, Florida",30.4380832,-84.2809332
+"Jacksonville, Florida",30.3321838,-81.655651
+"Gainesville, Florida",29.6519684,-82.3249846
+"Orlando, Florida",28.5421109,-81.3790304
+"Clearwater, Florida",27.9658533,-82.8001026
+"Miami, Florida",25.7741728,-80.19362
+"Jupiter, Florida",26.9342246,-80.0942087
+"Savannah, Georgia",32.0790074,-81.0921335
+"Augusta, Georgia",33.4709714,-81.9748429
+"Columbia, South Carolina",34.0003117,-81.0331309
+"Raleigh, North Carolina",35.7803977,-78.6390989
+"Durham, North Carolina",35.996653,-78.9018053
+"Chattanooga, Tennessee",35.0457219,-85.3094883
+"Macon, Georgia",32.8406946,-83.6324022
+"Waycross, Georgia",31.2135511,-82.3540178
+"Richmond, Virginia",37.5385087,-77.43428
+"Washington, DC",38.8950368,-77.0365427
+"Philadelphia, Pennsylvania",39.9527237,-75.1635262
+"Trenton, New Jersey",40.2203074,-74.7659
+"New York, New York",40.7127281,-74.0060152
+"Port Chester, New York",41.0017643,-73.6656834
+"New Haven, Connecticut",41.3082138,-72.9250518
+"Allentown, Pennsylvania",40.6022059,-75.4712794
+"Scranton, Pennsylvania",41.4086874,-75.6621294
+"Binghamton, New York",42.098698,-75.9125187
+"Syracuse, New York",43.0481221,-76.1474244
+"Buffalo, New York",42.8867166,-78.8783922
+"Hartford, Connecticut",41.764582,-72.6908547
+"Springfield, Massachusetts",42.1018764,-72.5886727
+"Worcester, Massachusetts",42.2625621,-71.8018877
+"Boston, Massachusetts",42.3554334,-71.060511
+"Portland, Maine",43.6573605,-70.2586618
+"Rutland, Vermont",43.6084792,-72.9724768
+"Albany, New York",42.6511674,-73.754968
+"Kingston, New York",41.9287812,-74.0023702
+"Manchester, New Hampshire",42.9956397,-71.4547891
+"Springfield, Illinois",39.7990175,-89.6439575

@@ -1,0 +1,16 @@
+node_a,node_b,length_km
+Milan,Turin,125.52
+Milan,Venice,243.8
+Genoa,Milan,119.26
+Genoa,Turin,123.93
+Bologna,Milan,200.7
+Bologna,Venice,130.08
+Bologna,Florence,80.95
+Florence,Genoa,197.54
+Florence,Rome,230.91
+Naples,Rome,188.43
+Naples,Palermo,314.03
+Bari,Venice,605.74
+Bari,Rome,374.62
+Bari,Naples,220.54
+Bari,Palermo,449.14

@@ -15,7 +15,7 @@ from .wdm import WdmMixin
 class Sim(WdmMixin, OtnMixin, RoutingMixin):
     """mode = "fine": ogni servizio e' un ODU per l'OTN2.  mode = "coarse": l'OTN2 commuta container da 100G."""
 
-    def __init__(self, G, mode, k_paths=K_PATHS):
+    def __init__(self, G, mode, k_paths=K_PATHS, candidate_paths=None):
         self.mode = mode
         self.nslots = int(CBAND_GHZ / SLOT_GHZ)
         self.U = network.working_graph(G).to_undirected()   # solo nodi e link 'up'
@@ -25,8 +25,10 @@ class Sim(WdmMixin, OtnMixin, RoutingMixin):
         self.spec = {frozenset(e): np.zeros(self.nslots, bool) for e in self.U.edges}   # slot occupati per link
         self.lps = []                                        # lightpath aperti
         self.conts = {}                                      # (coarse) (nodo, destinazione) -> container 10G aperti
-        self.kpaths = {(s, d): self._k_paths(s, d, k_paths)
-                       for s in self.names for d in self.names if s != d}
+        self.kpaths = candidate_paths if candidate_paths is not None else {
+            (s, d): self._k_paths(s, d, k_paths)
+            for s in self.names for d in self.names if s != d
+        }
 
     def _k_paths(self, s, d, k):
         """k cammini piu' corti (per lunghezza); lista vuota se s e d non sono collegati."""
@@ -94,3 +96,4 @@ class Sim(WdmMixin, OtnMixin, RoutingMixin):
         u["n_lightpaths"] = len(self.lps)
         u["lp_fill"] = sum(lp.used for lp in self.lps) / max(1, sum(lp.rate for lp in self.lps))
         return u
+

@@ -95,6 +95,25 @@ def test_disconnected_and_down_link():
         assert cap[0.05] > 0 and not reasons.get("no path")          # servizi generati solo tra nodi collegati
 
 
+def test_campaign_reuses_candidate_paths(monkeypatch):
+    from grooming.experiment import campaign
+
+    G = _graph("two_nodes", [("A", "B", 100)])
+    original = Sim._k_paths
+    calls = 0
+
+    def count_calls(self, *args):
+        nonlocal calls
+        calls += 1
+        return original(self, *args)
+
+    monkeypatch.setattr(Sim, "_k_paths", count_calls)
+    campaign(G, [(50, 50)], ("fine", "coarse"), seeds=3, max_services=20,
+             traffic_seeds=0, log=lambda _: None)
+
+    assert calls == 2
+
+
 def _chain(lengths):
     G = network.new_network("chain")
     names = [f"N{i}" for i in range(len(lengths) + 1)]
@@ -187,3 +206,4 @@ def test_paper_example_fig2():
         assert x.o2.odus == odus
         assert x.o2.cap == 3 * 500 + 2 * 100 and len(x.cards) == 2     # 3 OT + 2 schede di interconnessione
         assert [lp.used for lp in sim.lps] == load
+

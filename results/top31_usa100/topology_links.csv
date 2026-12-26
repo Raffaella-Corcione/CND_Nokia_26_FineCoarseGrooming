@@ -1,0 +1,172 @@
+node_a,node_b,length_km
+"Seattle, Washington","Spokane, Washington",551.49
+"Portland, Oregon","Seattle, Washington",349.75
+"Eugene, Oregon","Portland, Oregon",250.16
+"Eugene, Oregon","Sacramento, California",934.0
+"Sacramento, California","Salt Lake City, Utah",1285.04
+"Sacramento, California","San Francisco, California",180.57
+"San Francisco, California","San Jose, California",101.73
+"Modesto, California","Sacramento, California",170.07
+"Modesto, California","San Jose, California",128.64
+"Bakersfield, California","San Jose, California",505.79
+"Bakersfield, California","Modesto, California",461.55
+"Bakersfield, California","San Diego, California",511.98
+"Los Angeles, California","San Jose, California",737.37
+"Los Angeles, California","San Diego, California",268.88
+"San Diego, California","Tucson, Arizona",874.53
+"Las Vegas, Nevada","San Diego, California",638.6
+"Las Vegas, Nevada","Tempe, Arizona",634.15
+"Las Vegas, Nevada","Salt Lake City, Utah",876.29
+"Boise, Idaho","Portland, Oregon",831.84
+"Boise, Idaho","Salt Lake City, Utah",714.88
+"Boise, Idaho","Spokane, Washington",688.83
+"Tempe, Arizona","Tucson, Arizona",241.94
+"El Paso, Texas","Tucson, Arizona",639.48
+"El Paso, Texas","Lubbock, Texas",719.0
+"Albuquerque, New Mexico","Tempe, Arizona",779.73
+"Albuquerque, New Mexico","El Paso, Texas",554.88
+"Albuquerque, New Mexico","Amarillo, Texas",656.79
+"Albuquerque, New Mexico","Denver, Colorado",807.16
+"Denver, Colorado","Salt Lake City, Utah",894.71
+"Denver, Colorado","Wichita, Kansas",1051.76
+"Denver, Colorado","Omaha, Nebraska",1174.44
+"Denver, Colorado","Fort Collins, Colorado",141.91
+"Billings, Montana","Spokane, Washington",1066.63
+"Billings, Montana","Fort Collins, Colorado",961.65
+"Billings, Montana","Fargo, North Dakota",1359.06
+"Fargo, North Dakota","Sioux Falls, South Dakota",555.4
+"Fargo, North Dakota","Minneapolis, Minnesota",517.22
+"Omaha, Nebraska","Sioux Falls, South Dakota",393.99
+"Kansas City, Missouri","Omaha, Nebraska",399.58
+"Kansas City, Missouri","Wichita, Kansas",430.38
+"Kansas City, Missouri","St Louis, Missouri",575.12
+"Kansas City, Missouri","Oklahoma City, Oklahoma",719.69
+"Oklahoma City, Oklahoma","Wichita, Kansas",370.94
+"Oklahoma City, Oklahoma","St Louis, Missouri",1107.64
+"Dallas, Texas","Oklahoma City, Oklahoma",460.65
+"Dallas, Texas","Shreveport, Louisiana",430.44
+"Dallas, Texas","Houston, Texas",542.92
+"Dallas, Texas","Waco, Texas",210.57
+"Dallas, Texas","Lubbock, Texas",717.71
+"San Antonio, Texas","Waco, Texas",403.85
+"Lubbock, Texas","San Antonio, Texas",841.8
+"Amarillo, Texas","Denver, Colorado",862.98
+"Amarillo, Texas","Oklahoma City, Oklahoma",589.39
+"Amarillo, Texas","Lubbock, Texas",270.5
+"Houston, Texas","San Antonio, Texas",456.99
+"Houston, Texas","New Orleans, Louisiana",765.86
+"Jackson, Mississippi","Shreveport, Louisiana",503.22
+"Jackson, Mississippi","Memphis, Tennessee",475.06
+"Jackson, Mississippi","New Orleans, Louisiana",387.9
+"Little Rock, Arkansas","Oklahoma City, Oklahoma",723.39
+"Little Rock, Arkansas","Shreveport, Louisiana",423.92
+"Little Rock, Arkansas","Memphis, Tennessee",313.12
+"Memphis, Tennessee","St Louis, Missouri",581.07
+"Memphis, Tennessee","Nashville, Tennessee",475.39
+"Des Moines, Iowa","Omaha, Nebraska",294.46
+"Des Moines, Iowa","Kansas City, Missouri",432.11
+"Des Moines, Iowa","Peoria, Illinois",528.31
+"Des Moines, Iowa","Minneapolis, Minnesota",567.18
+"Milwaukee, Wisconsin","Minneapolis, Minnesota",719.14
+"Chicago, Illinois","Milwaukee, Wisconsin",197.13
+"Chicago, Illinois","South Bend, Indiana",173.93
+"Chicago, Illinois","Peoria, Illinois",315.39
+"Peoria, Illinois","Springfield, Illinois",149.41
+"South Bend, Indiana","Toledo, Ohio",337.95
+"Grand Rapids, Michigan","South Bend, Indiana",225.22
+"Detroit, Michigan","Grand Rapids, Michigan",338.38
+"Detroit, Michigan","Toledo, Ohio",128.53
+"Columbus, Ohio","Indianapolis, Indiana",405.52
+"Columbus, Ohio","Toledo, Ohio",290.02
+"Indianapolis, Indiana","St Louis, Missouri",554.81
+"Indianapolis, Indiana","Louisville, Kentucky",257.77
+"Indianapolis, Indiana","South Bend, Indiana",319.62
+"Cincinnati, Ohio","Columbus, Ohio",241.72
+"Cincinnati, Ohio","Knoxville, Tennessee",529.71
+"Cincinnati, Ohio","Louisville, Kentucky",215.24
+"Louisville, Kentucky","Nashville, Tennessee",374.06
+"Cleveland, Ohio","Columbus, Ohio",305.02
+"Cleveland, Ohio","Toledo, Ohio",231.51
+"Cleveland, Ohio","Pittsburgh, Pennsylvania",277.79
+"Pittsburgh, Pennsylvania","Washington, DC",458.6
+"Pittsburgh, Pennsylvania","Scranton, Pennsylvania",568.69
+"Charleston, West Virginia","Columbus, Ohio",321.76
+"Charleston, West Virginia","Cincinnati, Ohio",395.0
+"Charleston, West Virginia","Pittsburgh, Pennsylvania",408.03
+"Nashville, Tennessee","St Louis, Missouri",611.56
+"Knoxville, Tennessee","Nashville, Tennessee",386.18
+"Beckley, West Virginia","Cincinnati, Ohio",487.11
+"Beckley, West Virginia","Charleston, West Virginia",111.94
+"Beckley, West Virginia","Washington, DC",574.14
+"Beckley, West Virginia","Richmond, Virginia",497.25
+"Beckley, West Virginia","Durham, North Carolina",425.79
+"Charlotte, North Carolina","Knoxville, Tennessee",434.99
+"Charlotte, North Carolina","Durham, North Carolina",292.85
+"Atlanta, Georgia","Charlotte, North Carolina",546.39
+"Atlanta, Georgia","Chattanooga, Tennessee",250.56
+"Atlanta, Georgia","Birmingham, Alabama",337.12
+"Atlanta, Georgia","Montgomery, Alabama",352.77
+"Atlanta, Georgia","Macon, Georgia",184.69
+"Atlanta, Georgia","Augusta, Georgia",338.7
+"Birmingham, Alabama","Jackson, Mississippi",515.28
+"Birmingham, Alabama","Nashville, Tennessee",440.61
+"Birmingham, Alabama","Montgomery, Alabama",204.85
+"Mobile, Alabama","New Orleans, Louisiana",316.25
+"Mobile, Alabama","Montgomery, Alabama",373.51
+"Mobile, Alabama","Tallahassee, Florida",542.03
+"Tallahassee, Florida","Waycross, Georgia",304.79
+"Jacksonville, Florida","Tallahassee, Florida",378.13
+"Jacksonville, Florida","Waycross, Georgia",177.84
+"Jacksonville, Florida","Savannah, Georgia",302.25
+"Jacksonville, Florida","Orlando, Florida",301.26
+"Jacksonville, Florida","Jupiter, Florida",611.09
+"Gainesville, Florida","Tallahassee, Florida",311.36
+"Gainesville, Florida","Jacksonville, Florida",149.07
+"Gainesville, Florida","Orlando, Florida",230.81
+"Clearwater, Florida","Orlando, Florida",229.84
+"Clearwater, Florida","Miami, Florida",532.9
+"Jupiter, Florida","Orlando, Florida",328.47
+"Jupiter, Florida","Miami, Florida",194.06
+"Savannah, Georgia","Waycross, Georgia",230.09
+"Augusta, Georgia","Savannah, Georgia",263.1
+"Augusta, Georgia","Columbia, South Carolina",157.66
+"Augusta, Georgia","Macon, Georgia",254.21
+"Columbia, South Carolina","Raleigh, North Carolina",442.05
+"Raleigh, North Carolina","Savannah, Georgia",704.47
+"Raleigh, North Carolina","Richmond, Virginia",334.62
+"Durham, North Carolina","Raleigh, North Carolina",50.61
+"Chattanooga, Tennessee","Knoxville, Tennessee",242.52
+"Macon, Georgia","Waycross, Georgia",326.08
+"Richmond, Virginia","Washington, DC",232.19
+"Philadelphia, Pennsylvania","Washington, DC",298.92
+"New York, New York","Trenton, New Jersey",126.66
+"New York, New York","Port Chester, New York",64.56
+"Port Chester, New York","Trenton, New Jersey",190.77
+"New Haven, Connecticut","Port Chester, New York",106.12
+"New Haven, Connecticut","Worcester, Massachusetts",211.77
+"Allentown, Pennsylvania","Philadelphia, Pennsylvania",115.19
+"Allentown, Pennsylvania","New York, New York",186.31
+"Allentown, Pennsylvania","Scranton, Pennsylvania",136.65
+"Binghamton, New York","Scranton, Pennsylvania",119.23
+"Binghamton, New York","Kingston, New York",238.4
+"Binghamton, New York","Syracuse, New York",160.97
+"Buffalo, New York","Cleveland, Ohio",417.76
+"Buffalo, New York","Syracuse, New York",334.38
+"Hartford, Connecticut","Port Chester, New York",176.26
+"Hartford, Connecticut","New Haven, Connecticut",81.54
+"Hartford, Connecticut","Springfield, Massachusetts",57.67
+"Hartford, Connecticut","Kingston, New York",165.24
+"Springfield, Massachusetts","Worcester, Massachusetts",100.88
+"Boston, Massachusetts","New York, New York",458.55
+"Boston, Massachusetts","Worcester, Massachusetts",92.75
+"Boston, Massachusetts","Manchester, New Hampshire",117.21
+"Boston, Massachusetts","Portland, Maine",238.16
+"Portland, Maine","Rutland, Vermont",327.7
+"Rutland, Vermont","Worcester, Massachusetts",266.13
+"Albany, New York","Syracuse, New York",299.94
+"Albany, New York","Rutland, Vermont",185.93
+"Albany, New York","Kingston, New York",124.29
+"Kingston, New York","Port Chester, New York",160.25
+"Manchester, New Hampshire","Worcester, Massachusetts",129.48
+"Manchester, New Hampshire","Portland, Maine",182.32
+"Springfield, Illinois","St Louis, Missouri",207.71
